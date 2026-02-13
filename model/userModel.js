@@ -1,5 +1,5 @@
 const mongoose = require("mongoose");
-const usermodel = mongoose.Schema({
+const schema = mongoose.Schema({
     firstName:{
         type:String,
         required:true
@@ -22,5 +22,4 @@ const usermodel = mongoose.Schema({
             required:false
         },
    })
-module.exports = userModel;
-  
+module.exports =mongoose.model("user,userschema");   
